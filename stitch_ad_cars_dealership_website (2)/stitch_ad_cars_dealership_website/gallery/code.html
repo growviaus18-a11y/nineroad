@@ -1,0 +1,354 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — AD CARS Detailing &amp; PPF Studio | Al-Ahsa</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C83C09',
+        'on-primary': '#FFFFFF',
+        'ember': '#FF5A1F',
+        'on-ember': '#111214',
+        'surface': '#FFFFFF',
+        'on-surface': '#111214',
+        'surface-container': '#F4F3F1',
+        'on-surface-container': '#111214',
+        'surface-container-high': '#E8E6E1',
+        'on-surface-variant': '#5B6068',
+        'outline': '#D4D1CB',
+        'outline-variant': '#E6E4DF',
+        'obsidian': '#111214',
+        'on-obsidian': '#FFFFFF',
+        'obsidian-elevated': '#1A1C20',
+        'on-obsidian-elevated': '#F4F3F1',
+        'obsidian-muted': '#A1A6AE',
+        'obsidian-outline': '#2A2D33',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter Tight"', 'sans-serif'],
+        'headline': ['"Inter Tight"', 'sans-serif'],
+        'title': ['"Inter Tight"', 'sans-serif'],
+        'body': ['"Inter Tight"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1.8px', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.8px', fontWeight: '500' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1.2px', fontWeight: '500' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.6px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.8px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- SUBPAGE HEADER + HERO -->
+    <section class="bg-obsidian text-on-obsidian relative overflow-hidden">
+      <img src="images/image_1.png" alt="Matte satin-black Mercedes-AMG G63 under hex studio lighting" class="hidden lg:block absolute inset-y-0 right-0 w-3/5 h-full object-cover object-center pointer-events-none">
+      <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/95 to-obsidian/30 pointer-events-none"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/45 to-transparent pointer-events-none"></div>
+
+      <header class="relative z-20 w-full max-w-7xl mx-auto px-page-margin pt-6 pb-4 flex items-center justify-between gap-4">
+        <a href="../ad-cars-home/Home.html" class="inline-flex items-center gap-2.5 shrink-0">
+          <span class="w-9 h-9 rounded-lg bg-primary text-on-primary inline-flex items-center justify-center font-headline text-title-md">AD</span>
+          <span class="font-headline text-title-lg text-on-obsidian tracking-tight" data-design-text-token="title-lg">AD CARS</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-1 px-2 py-1.5 rounded-full bg-obsidian/40 backdrop-blur-md text-on-obsidian border border-on-obsidian/15">
+          <a href="../ad-cars-home/Home.html" class="px-4 py-1.5 rounded-full text-on-obsidian/80 hover:text-on-obsidian font-body text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="../ad-cars-about/AboutUs.html" class="px-4 py-1.5 rounded-full text-on-obsidian/80 hover:text-on-obsidian font-body text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">About</a>
+          <a href="../ad-cars-services/Services.html" class="px-4 py-1.5 rounded-full text-on-obsidian/80 hover:text-on-obsidian font-body text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Services</a>
+          <a href="../ad-cars-packages/Packages.html" class="px-4 py-1.5 rounded-full text-on-obsidian/80 hover:text-on-obsidian font-body text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Packages</a>
+          <a href="../ad-cars-gallery/Gallery.html" class="px-4 py-1.5 rounded-full bg-surface text-on-surface font-body text-label-lg" data-design-text-token="label-lg">Gallery</a>
+          <a href="../ad-cars-contact/ContactUs.html" class="px-4 py-1.5 rounded-full text-on-obsidian/80 hover:text-on-obsidian font-body text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <a href="../ad-cars-contact/ContactUs.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary text-on-primary font-body text-label-lg hover:opacity-90 transition-opacity duration-state-change shrink-0">
+          <span data-design-text-token="label-lg">Book a Detail</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </header>
+
+      <div class="relative z-10 w-full max-w-7xl mx-auto px-page-margin pt-16 pb-12 lg:pt-24 lg:pb-16 flex flex-col gap-12">
+        <div class="flex flex-col gap-5 max-w-2xl">
+          <span class="font-label text-label-sm uppercase text-obsidian-muted" data-design-text-token="label-sm">HOME / GALLERY</span>
+          <h1 class="font-display font-normal text-display-xl-mobile md:text-display-xl text-on-obsidian text-balance">
+            <span class="font-normal" data-design-text-token="display-xl">Fresh off the</span><br><span class="text-ember font-normal" data-design-text-token="display-xl">studio floor.</span>
+          </h1>
+          <p class="font-body text-body-lg text-on-obsidian/80 max-w-xl text-pretty" data-design-text-token="body-lg">
+            Exotics, flagship SUVs, and daily drivers from our Al-Kilabiyah bays — photographed under the same inspection lights we correct them with.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 pt-8 border-t border-on-obsidian/15">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm uppercase text-obsidian-muted" data-design-text-token="label-sm">ARCHIVE</span>
+            <span class="font-body text-body-md text-on-obsidian tabular-nums" data-design-text-token="body-md">1,800+ Builds</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm uppercase text-obsidian-muted" data-design-text-token="label-sm">CATEGORIES</span>
+            <span class="font-body text-body-md text-on-obsidian" data-design-text-token="body-md">PPF · Ceramic · Tint</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm uppercase text-obsidian-muted" data-design-text-token="label-sm">TURNAROUND</span>
+            <span class="font-body text-body-md text-on-obsidian" data-design-text-token="body-md">1 to 5 Studio Days</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm uppercase text-obsidian-muted" data-design-text-token="label-sm">DOCUMENTATION</span>
+            <span class="font-body text-body-md text-on-obsidian" data-design-text-token="body-md">WhatsApp Stage Photos</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / FILTERABLE PROJECTS -->
+    <section class="bg-surface py-section-lg">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-10">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-md uppercase text-on-surface-variant" data-design-text-token="label-md">01 / PROJECTS</span>
+            <h2 class="font-headline font-normal text-headline-lg-mobile md:text-display-lg text-on-surface" data-design-text-token="display-lg">
+              Recent studio builds.
+            </h2>
+          </div>
+
+          <div role="tablist" aria-label="Filter projects" class="inline-flex flex-wrap items-center gap-1 p-1 rounded-full bg-surface-container border border-outline-variant">
+            <button type="button" onclick="filterGallery(&#39;all&#39;, this)" class="gal-tab px-4 py-2 rounded-full bg-obsidian text-on-obsidian font-body text-label-lg"><span data-design-text-token="label-lg">All</span></button>
+            <button type="button" onclick="filterGallery(&#39;ppf&#39;, this)" class="gal-tab px-4 py-2 rounded-full text-on-surface-variant font-body text-label-lg"><span data-design-text-token="label-lg">PPF</span></button>
+            <button type="button" onclick="filterGallery(&#39;ceramic&#39;, this)" class="gal-tab px-4 py-2 rounded-full text-on-surface-variant font-body text-label-lg"><span data-design-text-token="label-lg">Ceramic</span></button>
+            <button type="button" onclick="filterGallery(&#39;tint&#39;, this)" class="gal-tab px-4 py-2 rounded-full text-on-surface-variant font-body text-label-lg"><span data-design-text-token="label-lg">Tint</span></button>
+            <button type="button" onclick="filterGallery(&#39;correction&#39;, this)" class="gal-tab px-4 py-2 rounded-full text-on-surface-variant font-body text-label-lg"><span data-design-text-token="label-lg">Correction</span></button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article data-cat="ppf" class="gal-card group rounded-xl overflow-hidden border border-outline-variant bg-surface-container flex flex-col">
+            <div class="overflow-hidden">
+              <img src="images/image_2.png" alt="McLaren 750S Full-Body PPF &amp; Ceramic" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+            </div>
+            <div class="p-6 flex flex-col gap-1.5">
+              <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">FULL-BODY PPF · 7-YEAR CERAMIC</span>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">McLaren 750S</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">8-mil wrapped-edge armor &amp; wheel coating · 4 days</p>
+            </div>
+          </article>
+
+          <article data-cat="ppf" class="gal-card group rounded-xl overflow-hidden border border-outline-variant bg-surface-container flex flex-col">
+            <div class="overflow-hidden">
+              <img src="images/image_1.png" alt="Mercedes-AMG G63 Matte Stealth PPF" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+            </div>
+            <div class="p-6 flex flex-col gap-1.5">
+              <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">FULL-BODY PPF · SATIN STEALTH</span>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Mercedes-AMG G63</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Full matte stealth conversion + tint · 5 days</p>
+            </div>
+          </article>
+
+          <article data-cat="ceramic" class="gal-card group rounded-xl overflow-hidden border border-outline-variant bg-surface-container flex flex-col">
+            <div class="overflow-hidden">
+              <img src="images/image_3.png" alt="Lexus LX 600 7-Year Ceramic Coating" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+            </div>
+            <div class="p-6 flex flex-col gap-1.5">
+              <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">CERAMIC COATING · 7-YEAR</span>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Lexus LX 600</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">2-stage correction + 9H pearl-coat seal · 2 days</p>
+            </div>
+          </article>
+
+          <article data-cat="ppf" class="gal-card group rounded-xl overflow-hidden border border-outline-variant bg-surface-container flex flex-col">
+            <div class="overflow-hidden">
+              <img src="images/image_4.png" alt="Porsche 911 Carrera Full-Front PPF" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+            </div>
+            <div class="p-6 flex flex-col gap-1.5">
+              <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">FULL-FRONT PPF · CERAMIC</span>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Porsche 911 Carrera</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Track-pack front PPF &amp; leather seal · 3 days</p>
+            </div>
+          </article>
+
+          <article data-cat="tint" class="gal-card group rounded-xl overflow-hidden border border-outline-variant bg-surface-container flex flex-col">
+            <div class="overflow-hidden">
+              <img src="images/image_5.png" alt="Range Rover Autobiography Ceramic Tint" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+            </div>
+            <div class="p-6 flex flex-col gap-1.5">
+              <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">CERAMIC TINT · FULL WINDOWS</span>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Range Rover Autobiography</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">60% heat-rejection nano-ceramic film · 1 day</p>
+            </div>
+          </article>
+
+          <article data-cat="correction" class="gal-card group rounded-xl overflow-hidden border border-outline-variant bg-surface-container flex flex-col">
+            <div class="overflow-hidden">
+              <img src="images/image_6.png" alt="BMW M4 Competition 3-Stage Correction" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+            </div>
+            <div class="p-6 flex flex-col gap-1.5">
+              <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">3-STAGE CORRECTION</span>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">BMW M4 Competition</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Deep swirl removal &amp; 5-year ceramic · 3 days</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / FEATURED BUILD -->
+    <section class="bg-obsidian text-on-obsidian py-section-lg">
+      <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 rounded-xl overflow-hidden border border-obsidian-outline">
+          <img src="images/image_7.png" alt="Porsche 911 GT3 Touring featured studio build" class="w-full h-80 md:h-96 object-cover">
+        </div>
+        <div class="lg:col-span-5 flex flex-col gap-6">
+          <span class="font-label text-label-md uppercase text-ember" data-design-text-token="label-md">02 / FEATURED BUILD</span>
+          <h2 class="font-headline font-normal text-headline-lg text-on-obsidian" data-design-text-token="headline-lg">
+            Porsche 911 GT3 Touring
+          </h2>
+          <p class="font-body text-body-md text-obsidian-muted" data-design-text-token="body-md">
+            Track days and Al-Ahsa highway miles. We wrapped every forward-facing panel in 8-mil film and sealed the rest in 7-year ceramic.
+          </p>
+          <div class="grid grid-cols-2 gap-4 pt-4 border-t border-obsidian-outline">
+            <div>
+              <span class="font-label text-label-sm uppercase text-obsidian-muted" data-design-text-token="label-sm">FILM</span>
+              <p class="font-title text-title-md text-on-obsidian" data-design-text-token="title-md">Full-front PPF, 8 mil</p>
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase text-obsidian-muted" data-design-text-token="label-sm">COATING</span>
+              <p class="font-title text-title-md text-on-obsidian" data-design-text-token="title-md">7-year ceramic</p>
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase text-obsidian-muted" data-design-text-token="label-sm">CORRECTION</span>
+              <p class="font-title text-title-md text-on-obsidian" data-design-text-token="title-md">2-stage polish</p>
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase text-obsidian-muted" data-design-text-token="label-sm">TIME IN BAY</span>
+              <p class="font-title text-title-md text-on-obsidian" data-design-text-token="title-md">4 days</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHARED FOOTER -->
+    <footer class="bg-obsidian text-on-obsidian border-t border-obsidian-outline mt-auto">
+      <div class="max-w-7xl mx-auto px-page-margin py-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-4 flex flex-col gap-4">
+          <div class="inline-flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-full bg-primary text-on-primary inline-flex items-center justify-center font-headline text-title-md">AD</span>
+            <span class="font-headline text-title-lg text-on-obsidian" data-design-text-token="title-lg">AD CARS</span>
+          </div>
+          <p class="font-body text-body-sm text-obsidian-muted max-w-xs" data-design-text-token="body-sm">Ceramic coating, paint protection film, and ceramic window tint in Al-Kilabiyah, Al-Ahsa.</p>
+        </div>
+        <div class="lg:col-span-2 flex flex-col gap-2">
+          <h3 class="font-title text-title-md text-on-obsidian" data-design-text-token="title-md">Services</h3>
+          <a href="../ad-cars-services/Services.html" class="font-body text-body-sm text-obsidian-muted hover:text-on-obsidian" data-design-text-token="body-sm">Paint Protection Film</a>
+          <a href="../ad-cars-services/Services.html" class="font-body text-body-sm text-obsidian-muted hover:text-on-obsidian" data-design-text-token="body-sm">Ceramic Coating</a>
+          <a href="../ad-cars-services/Services.html" class="font-body text-body-sm text-obsidian-muted hover:text-on-obsidian" data-design-text-token="body-sm">Window Tint</a>
+          <a href="../ad-cars-services/Services.html" class="font-body text-body-sm text-obsidian-muted hover:text-on-obsidian" data-design-text-token="body-sm">Paint Correction</a>
+        </div>
+        <div class="lg:col-span-2 flex flex-col gap-2">
+          <h3 class="font-title text-title-md text-on-obsidian" data-design-text-token="title-md">Studio</h3>
+          <a href="../ad-cars-about/AboutUs.html" class="font-body text-body-sm text-obsidian-muted hover:text-on-obsidian" data-design-text-token="body-sm">About Us</a>
+          <a href="../ad-cars-packages/Packages.html" class="font-body text-body-sm text-obsidian-muted hover:text-on-obsidian" data-design-text-token="body-sm">Packages</a>
+          <a href="../ad-cars-gallery/Gallery.html" class="font-body text-body-sm text-obsidian-muted hover:text-on-obsidian" data-design-text-token="body-sm">Gallery</a>
+          <a href="../ad-cars-contact/ContactUs.html" class="font-body text-body-sm text-obsidian-muted hover:text-on-obsidian" data-design-text-token="body-sm">Contact</a>
+        </div>
+        <div class="lg:col-span-4 flex flex-col gap-2">
+          <span class="font-label text-label-sm uppercase text-ember" data-design-text-token="label-sm">STUDIO HOURS · AL-AHSA</span>
+          <p class="font-headline text-title-lg text-on-obsidian tabular-nums" data-design-text-token="title-lg">Sat–Thu · 9:00–12:00 &amp; 15:00–22:00</p>
+          <p class="font-body text-body-sm text-obsidian-muted" data-design-text-token="body-sm">Friday: Closed · Al-Kilabiyah, Al-Ahsa</p>
+        </div>
+      </div>
+      <div class="border-t border-obsidian-outline">
+        <div class="max-w-7xl mx-auto px-page-margin py-5 font-body text-body-sm text-obsidian-muted">
+          <span data-design-text-token="body-sm">© 2026 AD CARS · Al-Ahsa, Saudi Arabia. All rights reserved.</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function filterGallery(cat, btn) {
+      document.querySelectorAll('.gal-card').forEach(card => {
+        if (cat === 'all' || card.dataset.cat === cat) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+      document.querySelectorAll('.gal-tab').forEach(el => {
+        el.classList.remove('bg-obsidian', 'text-on-obsidian');
+        el.classList.add('text-on-surface-variant');
+      });
+      btn.classList.add('bg-obsidian', 'text-on-obsidian');
+      btn.classList.remove('text-on-surface-variant');
+    }
+  </script>
+
+
+</body></html>
