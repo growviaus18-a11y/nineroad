@@ -566,10 +566,204 @@ export const REVIEWS = [
     dateAr: "قبل 7 أشهر",
     serviceTagEn: "Car Care",
     serviceTagAr: "عناية بالسيارات",
+    quoteEn: "Good",
+    quoteAr: "جيد جداً",
+  },
+  {
+    author: "Nasser Alshaghdaly",
+    badgeEn: "Local Guide · 74 reviews · 22 photos",
+    badgeAr: "مرشد محلي · 74 مراجعة · 22 صورة",
+    rating: 5,
+    dateEn: "5 months ago",
+    dateAr: "قبل 5 أشهر",
+    serviceTagEn: "Exterior Shine & Headlight PPF",
+    serviceTagAr: "تلميع خارجي وحماية أنوار",
     quoteEn:
-      "Good",
+      "Wow, they did an exterior shine and headlight protection job, and the result is amazing! The prices are reasonable, and the service and staff are excellent. I highly recommend them.",
     quoteAr:
-      "جيد جداً",
+      "ما شاء الله عملوا تلميع خارجي وحماية أنوار والنتيجة مذهلة! الأسعار معقولة والخدمة والطاقم ممتازين. أنصح بهم بشدة.",
+  },
+  {
+    author: "Mood Alnakhli",
+    badgeEn: "Verified Customer · 7 reviews",
+    badgeAr: "عميل موثق · 7 مراجعات",
+    rating: 5,
+    dateEn: "3 days ago",
+    dateAr: "قبل 3 أيام",
+    serviceTagEn: "Interior & Exterior Polish",
+    serviceTagAr: "تلميع داخلي وخارجي",
+    quoteEn:
+      "My experience with the company was more than wonderful, and without exaggeration, the treatment was more than classy, the work was excellent, and the honesty was genuine. I had them polish (interior and exterior).",
+    quoteAr:
+      "تجربتي مع الشركة أكثر من رائعة، وبدون مبالغة التعامل راقٍ جداً والعمل ممتاز والأمانة حقيقية. عملت عندهم تلميع داخلي وخارجي.",
+  },
+  {
+    author: "Aslam Murad",
+    badgeEn: "Verified Customer · 13 reviews · 7 photos",
+    badgeAr: "عميل موثق · 13 مراجعة · 7 صور",
+    rating: 5,
+    dateEn: "2 months ago",
+    dateAr: "قبل شهرين",
+    serviceTagEn: "Full Polish",
+    serviceTagAr: "تلميع شامل",
+    quoteEn:
+      "I had it polished and it was 100% excellent. Thank God, brother Ahmed did a great job and fixed the car.",
+    quoteAr:
+      "عملت تلميع وكان ممتاز 100%. الحمد لله الأخ أحمد قام بعمل رائع.",
+  },
+  {
+    author: "Hussam Dmaisy",
+    badgeEn: "Local Guide · 17 reviews · 3 photos",
+    badgeAr: "مرشد محلي · 17 مراجعة · 3 صور",
+    rating: 5,
+    dateEn: "3 months ago",
+    dateAr: "قبل 3 أشهر",
+    serviceTagEn: "Body & Rims Polish",
+    serviceTagAr: "تلميع بودي وجنوط",
+    quoteEn:
+      "Excellent and professional work, very respectful staff, and a classy service. I had my car body and rims polished there, and the work was top-notch.",
+    quoteAr:
+      "عمل ممتاز واحترافي، طاقم محترم جداً وخدمة راقية. لمعت البودي والجنوط عندهم والشغل كان في القمة.",
+  },
+  {
+    author: "GaMaL Ali",
+    badgeEn: "Verified Customer · 3 reviews · 12 photos",
+    badgeAr: "عميل موثق · 3 مراجعات · 12 صورة",
+    rating: 5,
+    dateEn: "7 months ago",
+    dateAr: "قبل 7 أشهر",
+    serviceTagEn: "Polish & Protection",
+    serviceTagAr: "تلميع وحماية",
+    quoteEn:
+      "Neat and professional work for polishing and protection. Thank you, brother Mohammed.",
+    quoteAr:
+      "شغل مرتب واحترافي للتلميع والحماية. شكراً للأخ محمد.",
+  },
+  {
+    author: "Fasail Almzyad",
+    badgeEn: "Verified Customer · 6 reviews · 2 photos",
+    badgeAr: "عميل موثق · 6 مراجعات · صورتان",
+    rating: 5,
+    dateEn: "3 months ago",
+    dateAr: "قبل 3 أشهر",
+    serviceTagEn: "King Fahd Branch",
+    serviceTagAr: "فرع حي الملك فهد",
+    quoteEn:
+      "Their work is excellent, and I would like to thank Mr. Ahmed for his kind and professional manner at the King Fahd neighborhood branch.",
+    quoteAr:
+      "عملهم ممتاز، وأشكر الأستاذ أحمد على تعامله اللطيف والاحترافي في فرع حي الملك فهد.",
+  },
+  {
+    author: "Mohammed",
+    badgeEn: "Local Guide · 39 reviews · 4 photos",
+    badgeAr: "مرشد محلي · 39 مراجعة · 4 صور",
+    rating: 5,
+    dateEn: "3 months ago",
+    dateAr: "قبل 3 أشهر",
+    serviceTagEn: "PPF, Tint & Polish",
+    serviceTagAr: "حماية PPF وعازل وتلميع",
+    quoteEn:
+      "A truly excellent experience with Nine Road, especially with Ahmed. He explained everything clearly regarding PPF protection, heat insulation, and polishing. His work was neat and clean.",
+    quoteAr:
+      "تجربة ممتازة جداً مع ناين رود وخاصة مع أحمد. شرح كل شيء بوضوح بخصوص حماية PPF والعازل الحراري والتلميع. شغله مرتب ونظيف.",
+  },
+  {
+    author: "محمد علي",
+    badgeEn: "Verified Customer · 2 reviews · 1 photo",
+    badgeAr: "عميل موثق · مراجعتان · صورة واحدة",
+    rating: 5,
+    dateEn: "6 months ago",
+    dateAr: "قبل 6 أشهر",
+    serviceTagEn: "Thermal Insulation",
+    serviceTagAr: "عازل حراري",
+    quoteEn:
+      "Mashallah, I had them do thermal insulation work, and their job is 100% perfect. I highly recommend them.",
+    quoteAr:
+      "ما شاء الله عملت عندهم عازل حراري وشغلهم مضبوط 100%. أنصح بهم بشدة.",
+  },
+  {
+    author: "ايمان عبدالعزيز",
+    badgeEn: "Verified Customer · 8 reviews",
+    badgeAr: "عميل موثق · 8 مراجعات",
+    rating: 5,
+    dateEn: "6 months ago",
+    dateAr: "قبل 6 أشهر",
+    serviceTagEn: "Full Detailing",
+    serviceTagAr: "عناية شاملة",
+    quoteEn:
+      "They are amazing, their service is excellent, their treatment is top-notch, and their work is clean and truly outstanding.",
+    quoteAr:
+      "ممتازين جداً، خدمتهم رائعة وتعاملهم راقٍ وشغلهم نظيف ومميز.",
+  },
+  {
+    author: "Eyad Al-Khawaldeh",
+    badgeEn: "Verified Customer · 10 reviews",
+    badgeAr: "عميل موثق · 10 مراجعات",
+    rating: 5,
+    dateEn: "3 weeks ago",
+    dateAr: "قبل 3 أسابيع",
+    serviceTagEn: "Fast Service",
+    serviceTagAr: "خدمة سريعة",
+    quoteEn:
+      "Excellent, fast, and professional service; honest and respectful dealings.",
+    quoteAr:
+      "خدمة ممتازة وسريعة واحترافية؛ تعامل صادق ومحترم.",
+  },
+  {
+    author: "saad ibrahim",
+    badgeEn: "Local Guide · 14 reviews · 2 photos",
+    badgeAr: "مرشد محلي · 14 مراجعة · صورتان",
+    rating: 5,
+    dateEn: "a month ago",
+    dateAr: "قبل شهر",
+    serviceTagEn: "Headlight PPF",
+    serviceTagAr: "حماية PPF للأنوار",
+    quoteEn:
+      "I had PPF protection installed on my headlights there, and their work was excellent, may God bless them, and the price was reasonable.",
+    quoteAr:
+      "ركبت حماية PPF للأنوار عندهم وشغلهم ممتاز الله يبارك لهم والسعر معقول.",
+  },
+  {
+    author: "سليمان ابراهيم",
+    badgeEn: "Local Guide · 22 reviews",
+    badgeAr: "مرشد محلي · 22 مراجعة",
+    rating: 5,
+    dateEn: "9 months ago",
+    dateAr: "قبل 9 أشهر",
+    serviceTagEn: "Polish & Nano Protection",
+    serviceTagAr: "تلميع ونانو سيراميك",
+    quoteEn:
+      "Excellent service, and thank you to Mr. Mohammed. I went to them because of some tarnish on the hood, and they did a full polish and nano-protection treatment. The car is shining like new again.",
+    quoteAr:
+      "خدمة ممتازة وشكراً للأستاذ محمد. جئتهم بسبب بهتان في الكبوت وعملوا تلميع كامل ومعالجة نانو. السيارة رجعت تلمع كأنها جديدة.",
+  },
+  {
+    author: "MESHARI ALMUTAIRI",
+    badgeEn: "Local Guide · 26 reviews · 1 photo",
+    badgeAr: "مرشد محلي · 26 مراجعة · صورة واحدة",
+    rating: 5,
+    dateEn: "8 months ago",
+    dateAr: "قبل 8 أشهر",
+    serviceTagEn: "Detailing & Care",
+    serviceTagAr: "تلميع وعناية",
+    quoteEn:
+      "Their work is outstanding, especially Mr. Mohammed, whose service is excellent, and the staff are superb.",
+    quoteAr:
+      "عملهم متميز، خاصة الأستاذ محمد الذي يقدم خدمة ممتازة، والطاقم رائع.",
+  },
+  {
+    author: "ابو رامي الشمهاني",
+    badgeEn: "Verified Customer · 11 reviews · 3 photos",
+    badgeAr: "عميل موثق · 11 مراجعة · 3 صور",
+    rating: 5,
+    dateEn: "9 months ago",
+    dateAr: "قبل 9 أشهر",
+    serviceTagEn: "Detailing & Care",
+    serviceTagAr: "عناية وتلميع",
+    quoteEn:
+      "Mashallah, their work is excellent and truly commendable. I thank them for their attention and reasonable prices.",
+    quoteAr:
+      "ما شاء الله عملهم ممتاز ويستحق الثناء. أشكرهم على اهتمامهم وأسعارهم المعقولة.",
   },
 ];
 
