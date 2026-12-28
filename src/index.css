@@ -71,6 +71,8 @@ select {
 .car-drive-in {
   animation: carDriveIn 1.45s cubic-bezier(0.16, 1, 0.3, 1) both;
   will-change: transform, opacity;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
 }
 
 [dir="rtl"] .car-drive-in {

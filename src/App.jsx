@@ -1,10 +1,12 @@
-import React, { Suspense, lazy, useEffect } from "react";
+import React, { Suspense, lazy, useEffect, useState } from "react";
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
+import { MotionConfig } from "framer-motion";
 import { StudioProvider } from "./context/StudioContext";
 import HomePage from "./pages/HomePage";
 import Footer from "./components/Footer";
 import MobileDrawer from "./components/MobileDrawer";
 import ProcessModal from "./components/ProcessModal";
+import IntroReveal from "./components/IntroReveal";
 
 const AboutPage = lazy(() => import("./pages/AboutPage"));
 const ServicesPage = lazy(() => import("./pages/ServicesPage"));
@@ -34,9 +36,13 @@ function PageFallback() {
 }
 
 export default function App() {
+  const [, setIntroDone] = useState(false);
+
   return (
-    <StudioProvider>
-      <BrowserRouter>
+    <MotionConfig reducedMotion="user">
+      <StudioProvider>
+        <IntroReveal onComplete={() => setIntroDone(true)} />
+        <BrowserRouter>
         <ScrollToTop />
         <div className="min-h-screen flex flex-col bg-surface text-on-surface font-body antialiased">
           <main className="flex-1 flex flex-col">
@@ -67,5 +73,6 @@ export default function App() {
         </div>
       </BrowserRouter>
     </StudioProvider>
+    </MotionConfig>
   );
 }
