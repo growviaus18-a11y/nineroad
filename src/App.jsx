@@ -36,7 +36,7 @@ function PageFallback() {
 }
 
 export default function App() {
-  const [, setIntroDone] = useState(false);
+  const [introDone, setIntroDone] = useState(false);
 
   return (
     <MotionConfig reducedMotion="user">
@@ -48,7 +48,7 @@ export default function App() {
           <main className="flex-1 flex flex-col">
             <Suspense fallback={<PageFallback />}>
               <Routes>
-                <Route path="/" element={<HomePage />} />
+                <Route path="/" element={<HomePage introDone={introDone} />} />
                 <Route path="/about" element={<AboutPage />} />
                 <Route path="/services" element={<ServicesPage />} />
                 <Route path="/packages" element={<PackagesPage />} />

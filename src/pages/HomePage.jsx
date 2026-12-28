@@ -17,7 +17,7 @@ import {
   SERVICES,
 } from "../data/studioData";
 
-export default function HomePage() {
+export default function HomePage({ introDone = true }) {
   const { isAr, studioStatus } = useStudio();
   const [whyRef, whyInView] = useInViewOnce(0.18);
 
@@ -125,7 +125,7 @@ export default function HomePage() {
 
               {/* Mobile Car Cutout (bigger & cropped off-side like desktop) */}
               <div className="lg:hidden relative w-[135%] ms-[4%] sm:w-[115%] sm:ms-[10%] mt-6 -mb-10">
-                <div className="relative car-drive-in">
+                <div className={`relative ${introDone ? "car-drive-in" : "opacity-0 translate-x-[340px]"}`}>
                   <div className="car-floor-shadow-soft absolute -bottom-3 inset-x-4 h-9 rounded-full pointer-events-none" />
                   <div className="car-floor-shadow-tight absolute -bottom-1 inset-x-8 h-5 rounded-full pointer-events-none" />
                   <span
@@ -163,7 +163,7 @@ export default function HomePage() {
 
         {/* Desktop Cropped Car Cutout Portrait anchored bottom-right with 3D tire overhang into white section */}
         <div className="hidden lg:block absolute -bottom-6 -end-[14%] xl:-end-[12%] w-[72%] xl:w-[68%] max-w-[1040px] z-30 pointer-events-none">
-          <div className="relative car-drive-in">
+          <div className={`relative ${introDone ? "car-drive-in" : "opacity-0 translate-x-[340px]"}`}>
             <div className="car-floor-shadow-soft absolute -bottom-5 left-[2%] right-0 h-12 rounded-full" />
             <div className="car-floor-shadow-tight absolute -bottom-2.5 left-[6%] right-[4%] h-7 rounded-full" />
 
