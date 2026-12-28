@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import WhatsAppIcon from "../components/WhatsAppIcon";
 import SubpageHero from "../components/SubpageHero";
@@ -28,7 +28,7 @@ export default function ContactPage() {
   const handleSubmit = (e) => {
     e.preventDefault();
     const lines = [
-      `AD CARS Booking Request`,
+      `NINE ROAD Booking Request`,
       `Name: ${name}`,
       `Phone: ${phone}`,
       `Vehicle: ${vehicle}`,
@@ -56,7 +56,7 @@ export default function ContactPage() {
         subtitleAr="أرسل بيانات سيارتك بالأسفل أو اتصل بنا مباشرة. نرد سريعاً بالسعر وأقرب موعد متاح."
         stats={[
           { labelEn: "DIRECT LINE", labelAr: "الرقم المباشر", valueEn: STUDIO_BUSINESS.phoneDisplay, valueAr: STUDIO_BUSINESS.phoneDisplay },
-          { labelEn: "LOCATION", labelAr: "الموقع", valueEn: "Al-Kilabiyah, Al-Ahsa", valueAr: "الكلابية، الأحساء" },
+          { labelEn: "LOCATION", labelAr: "الموقع", valueEn: "Riyadh", valueAr: "الرياض، الرياض" },
           { labelEn: "MORNING BAY", labelAr: "الفترة الصباحية", valueEn: "Sat–Thu · 9:00–12:00", valueAr: "السبت–الخميس · 9:00–12:00" },
           { labelEn: "EVENING BAY", labelAr: "الفترة المسائية", valueEn: "Sat–Thu · 15:00–22:00", valueAr: "السبت–الخميس · 15:00–22:00" },
         ]}
@@ -136,8 +136,8 @@ export default function ContactPage() {
                 </h3>
                 <p className="font-body text-body-md text-on-surface-variant">
                   {isAr
-                    ? "اضغط الزر بالأسفل لإرسال تفاصيل سيارتك مباشرة إلى فريق الاستقبال في الكلابية."
-                    : "Tap below to send your vehicle profile straight to our Al-Kilabiyah studio desk on WhatsApp."}
+                    ? "اضغط الزر بالأسفل لإرسال تفاصيل سيارتك مباشرة إلى فريق الاستقبال في الرياض."
+                    : "Tap below to send your vehicle profile straight to our Riyadh studio desk on WhatsApp."}
                 </p>
                 <div className="flex flex-wrap gap-3 pt-2">
                   <a
@@ -270,7 +270,7 @@ export default function ContactPage() {
               {isAr ? "02 / تفضل بزيارتنا" : "02 / VISIT US"}
             </span>
             <h2 className="font-display font-medium text-headline-lg-mobile md:text-headline-lg text-on-surface tracking-[-0.02em]">
-              {isAr ? "زُر الاستوديو في الكلابية." : "Drop by the studio."}
+              {isAr ? "زُر الاستوديو في الرياض." : "Drop by the studio."}
             </h2>
             <p className="font-body text-body-sm text-on-surface-variant">
               {isAr

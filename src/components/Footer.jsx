@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { useStudio } from "../context/StudioContext";
 import { STUDIO_BUSINESS } from "../data/studioData";
@@ -38,8 +38,8 @@ export default function Footer() {
         <div className="lg:col-span-5 flex flex-col gap-5">
           <Link to="/" className="inline-flex items-center self-start">
             <img
-              src="/images/ad-cars-logo.webp"
-              alt="AD CARS — الخيار الأفضل للعناية بالسيارات"
+              src="/images/nine-road-logo.jpg"
+              alt="NINE ROAD — خدمة العناية الشاملة للسيارات"
               width={180}
               height={120}
               loading="lazy"
@@ -49,8 +49,8 @@ export default function Footer() {
 
           <p className="font-body text-body-sm text-obsidian-muted max-w-xs leading-relaxed">
             {isAr
-              ? "أفلام حماية الطلاء PPF، نانو سيراميك 9H، تظليل عازل حراري، وتعديل الصدمات على البارد في الكلابية، الأحساء."
-              : "Certified PPF, 9H ceramic coating, thermal window tint, and paintless cold dent repair in Al-Kilabiyah, Al-Ahsa."}
+              ? "أفلام حماية الطلاء PPF، نانو سيراميك 9H، تظليل عازل حراري، وتعديل الصدمات على البارد في الرياض، الرياض."
+              : "Certified PPF, 9H ceramic coating, thermal window tint, and paintless cold dent repair in Riyadh."}
           </p>
 
           <div className="flex items-center gap-2.5">
@@ -65,7 +65,7 @@ export default function Footer() {
             </a>
             <a
               href={`tel:${STUDIO_BUSINESS.phoneRaw}`}
-              aria-label="Call AD CARS"
+              aria-label="Call NINE ROAD"
               className="w-10 h-10 rounded-lg border border-obsidian-outline bg-obsidian/60 text-obsidian-muted hover:text-gold-soft hover:border-gold/60 inline-flex items-center justify-center transition-colors"
             >
               <Icon name="call" size={17} />
@@ -145,7 +145,7 @@ export default function Footer() {
 
         <div className="lg:col-span-3 flex flex-col gap-3">
           <h3 className="font-title font-semibold text-title-md text-on-obsidian">
-            {isAr ? "الأحساء · الكلابية" : "Al-Ahsa Studio"}
+            {isAr ? "الرياض · الرياض" : "RIYADH Studio"}
           </h3>
           <p className="font-body text-body-sm text-on-obsidian tabular-nums">
             {isAr ? STUDIO_BUSINESS.hoursShortAr : STUDIO_BUSINESS.hoursShortEn}
@@ -186,8 +186,8 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-page-margin py-6 flex flex-wrap items-center justify-between gap-4 font-body text-body-sm text-obsidian-muted">
           <span>
             {isAr
-              ? "© 2026 AD CARS · الأحساء، المملكة العربية السعودية. جميع الحقوق محفوظة."
-              : "© 2026 AD CARS · Al-Ahsa, Saudi Arabia. All rights reserved."}
+              ? "© 2026 NINE ROAD · الرياض، المملكة العربية السعودية. جميع الحقوق محفوظة."
+              : "© 2026 NINE ROAD · RIYADH, Saudi Arabia. All rights reserved."}
           </span>
           <a
             href={STUDIO_BUSINESS.mapsUrl}
@@ -195,7 +195,7 @@ export default function Footer() {
             rel="noopener noreferrer"
             className="hover:text-gold-soft transition-colors"
           >
-            {isAr ? "4.8★ تقييم جوجل · الكلابية" : "4.8★ Verified on Google · Al-Kilabiyah"}
+            {isAr ? "4.8★ تقييم جوجل · الرياض" : "4.8★ Verified on Google · Riyadh"}
           </a>
         </div>
       </div>

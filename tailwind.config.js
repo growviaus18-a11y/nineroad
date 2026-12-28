@@ -5,9 +5,9 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: "#C83C09",
+        primary: "#B57C0A",
         "on-primary": "#FFFFFF",
-        ember: "#FF5A1F",
+        ember: "#F5B82E",
         "on-ember": "#111214",
         gold: "#D8A648",
         "gold-soft": "#F3CE7A",

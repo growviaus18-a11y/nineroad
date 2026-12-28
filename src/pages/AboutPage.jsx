@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 import { ArrowUpRight, BadgeCheck, ShieldCheck, Users, Wind } from "lucide-react";
 import SubpageHero from "../components/SubpageHero";
 import { useStudio } from "../context/StudioContext";
@@ -16,12 +16,12 @@ export default function AboutPage() {
         breadcrumbAr="الرئيسية / من نحن"
         titleEn="Real protection."
         titleAr="حماية حقيقية."
-        accentEn="Done in Al-Ahsa."
-        accentAr="في قلب الأحساء."
-        subtitleEn="In Al-Kilabiyah, Abu Ali and our crew measure every panel, polish under bright inspection lights, and seal your paint inside a dust-free bay."
-        subtitleAr="في مركز الكلابية، نفحص سماكة الطلاء، نلمّع تحت إضاءة دقيقة، ونركب الحماية داخل غرف معزولة عن الغبار."
+        accentEn="Done in RIYADH."
+        accentAr="في قلب الرياض."
+        subtitleEn="In Riyadh, Abu Ali and our crew measure every panel, polish under bright inspection lights, and seal your paint inside a dust-free bay."
+        subtitleAr="في مركز الرياض، نفحص سماكة الطلاء، نلمّع تحت إضاءة دقيقة، ونركب الحماية داخل غرف معزولة عن الغبار."
         stats={[
-          { labelEn: "LOCATION", labelAr: "الموقع", valueEn: "Al-Kilabiyah, Al-Ahsa", valueAr: "الكلابية، الأحساء" },
+          { labelEn: "LOCATION", labelAr: "الموقع", valueEn: "Riyadh", valueAr: "الرياض، الرياض" },
           { labelEn: "LEADERSHIP", labelAr: "الإشراف", valueEn: "Founder-Led · Abu Ali", valueAr: "إشراف مباشر · بو علي" },
           { labelEn: "ENVIRONMENT", labelAr: "البيئة", valueEn: "Dust-Filtered Bays", valueAr: "غرف معزولة عن الغبار" },
           {
@@ -80,7 +80,7 @@ export default function AboutPage() {
             <div className="relative rounded-3xl overflow-hidden bg-obsidian text-on-obsidian min-h-[300px] md:min-h-[340px] flex flex-col justify-between p-6">
               <img
                 src="/images/subpages/about-team.webp"
-                alt={isAr ? "فريق AD CARS داخل الاستوديو" : "AD CARS specialists inside the Al-Kilabiyah bay"}
+                alt={isAr ? "فريق NINE ROAD داخل الاستوديو" : "NINE ROAD specialists inside the Riyadh bay"}
                 loading="lazy"
                 decoding="async"
                 className="absolute inset-0 w-full h-full object-cover opacity-80"
@@ -102,7 +102,7 @@ export default function AboutPage() {
                   href={STUDIO_BUSINESS.mapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Open AD CARS on Google Maps"
+                  aria-label="Open NINE ROAD on Google Maps"
                   className="w-10 h-10 rounded-full bg-ember text-on-obsidian inline-flex items-center justify-center hover:scale-105 transition-transform"
                 >
                   <ArrowUpRight size={18} />
@@ -154,13 +154,13 @@ export default function AboutPage() {
             <div className="lg:col-span-5 flex flex-col gap-6">
               <h2 className="font-display font-medium text-headline-lg-mobile md:text-display-lg text-on-surface leading-[1.08] tracking-[-0.02em]">
                 {isAr
-                  ? "استوديو الكلابية لمن يقرأ تفاصيل الانعكاس."
-                  : "Al-Kilabiyah’s studio for owners who read reflections."}
+                  ? "استوديو الرياض لمن يقرأ تفاصيل الانعكاس."
+                  : "Riyadh’s studio for owners who read reflections."}
               </h2>
               <p className="font-body text-body-md text-on-surface-variant border-l-2 border-ember pl-4">
                 {isAr
-                  ? "أسسنا مركز AD CARS ليكون بديلاً للعمل المتسرع — كل سيارة تحصل على وقتها الكامل في الفحص والتلميع والحماية."
-                  : "We built AD CARS to replace rushed wash-and-wax shops with measured, unhurried craft backed by honest warranties."}
+                  ? "أسسنا مركز NINE ROAD ليكون بديلاً للعمل المتسرع — كل سيارة تحصل على وقتها الكامل في الفحص والتلميع والحماية."
+                  : "We built NINE ROAD to replace rushed wash-and-wax shops with measured, unhurried craft backed by honest warranties."}
               </p>
               <div className="flex flex-col gap-1">
                 <span className="font-display font-medium text-display-lg text-on-surface tabular-nums">
@@ -233,8 +233,8 @@ export default function AboutPage() {
             </h2>
             <p className="font-body text-body-md text-obsidian/80">
               {isAr
-                ? "آراء حقيقية وموثقة من عملاء AD CARS في الأحساء والمنطقة الشرقية."
-                : "Verified Google Maps feedback from drivers across Al-Ahsa and the Eastern Province."}
+                ? "آراء حقيقية وموثقة من عملاء NINE ROAD في الرياض والمنطقة الشرقية."
+                : "Verified Google Maps feedback from drivers across RIYADH and the Eastern Province."}
             </p>
           </div>
 

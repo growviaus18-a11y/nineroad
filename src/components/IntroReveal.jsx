@@ -1,8 +1,8 @@
-import React, { useEffect, useState } from "react";
+﻿import React, { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 
 /**
- * High-craft obsidian + ember intro reveal with the AD CARS logo.
+ * High-craft obsidian + ember intro reveal with the NINE ROAD logo.
  * Uses GPU-composited transforms, opacity, and clip-path for zero-jitter 60fps playback.
  */
 export default function IntroReveal({ onComplete }) {
@@ -32,7 +32,7 @@ export default function IntroReveal({ onComplete }) {
     <AnimatePresence onExitComplete={handleExitComplete}>
       {visible && (
         <motion.div
-          key="ad-cars-intro"
+          key="nine-road-intro"
           initial={{ opacity: 1 }}
           exit={{
             y: "-100%",
@@ -41,7 +41,7 @@ export default function IntroReveal({ onComplete }) {
           onClick={() => setVisible(false)}
           className="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-[#090a0c] select-none cursor-pointer overflow-hidden"
           style={{ willChange: "transform" }}
-          aria-label="AD CARS Studio Intro"
+          aria-label="NINE ROAD Studio Intro"
         >
           {/* Ambient ember radial glow */}
           <motion.div
@@ -81,8 +81,8 @@ export default function IntroReveal({ onComplete }) {
               {/* Glossy light sweep across the logo */}
               <div className="relative overflow-hidden rounded-2xl p-3">
                 <img
-                  src="/images/ad-cars-logo.webp"
-                  alt="AD CARS"
+                  src="/images/nine-road-logo.jpg"
+                  alt="NINE ROAD"
                   className="h-16 sm:h-20 w-auto object-contain drop-shadow-[0_10px_28px_rgba(255,90,31,0.35)]"
                   decoding="sync"
                   loading="eager"

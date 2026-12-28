@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+﻿import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { useStudio } from "../context/StudioContext";
 import { PROCESS_STAGES } from "../data/studioData";
@@ -32,7 +32,7 @@ export default function ProcessModal() {
         <div className="flex items-start justify-between gap-4">
           <div>
             <span className="font-label text-label-sm uppercase text-ember">
-              {isAr ? "داخل مركز الأحساء" : "INSIDE THE AL-AHSA BAY"}
+              {isAr ? "داخل مركز الرياض" : "INSIDE THE RIYADH BAY"}
             </span>
             <h3 id="process-modal-title" className="font-headline text-headline-md text-on-obsidian mt-1">
               {isAr ? "رحلة سيارتك في 5 مراحل دقيقة" : "Five stages. Zero shortcuts."}

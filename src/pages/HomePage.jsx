@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 import { Link } from "react-router-dom";
 import Header, { prefetchRoute } from "../components/Header";
 import ClosingCta from "../components/ClosingCta";
@@ -52,8 +52,8 @@ export default function HomePage({ introDone = true }) {
 
               <p className="font-body text-body-md md:text-body-lg text-on-obsidian/85 max-w-md text-pretty leading-relaxed">
                 {isAr
-                  ? "أفلام حماية PPF، نانو سيراميك 9H، وتظليل عازل للحرارة في الكلابية، الأحساء."
-                  : "Self-healing PPF, 9H ceramic coating, and heat-blocking tint in Al-Kilabiyah, Al-Ahsa."}
+                  ? "أفلام حماية PPF، نانو سيراميك 9H، وتظليل عازل للحرارة في الرياض، الرياض."
+                  : "Self-healing PPF, 9H ceramic coating, and heat-blocking tint in Riyadh."}
               </p>
 
               <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -109,13 +109,13 @@ export default function HomePage({ introDone = true }) {
                         studioStatus.open ? "bg-success" : "bg-ember"
                       }`}
                     />
-                    <span>{isAr ? "ساعات المركز · الأحساء" : "Studio Hours · Al-Ahsa"}</span>
+                    <span>{isAr ? "ساعات المركز · الرياض" : "Studio Hours · RIYADH"}</span>
                   </span>
                   <span className="font-title font-bold text-title-md text-on-obsidian">
                     {isAr ? "السبت–الخميس · 9–12 و 3–10" : "Sat–Thu · 9–12 & 3–10 PM"}
                   </span>
                   <span className="font-body text-body-sm text-on-obsidian/85 group-hover:text-gold-soft transition-colors">
-                    {isAr ? "الكلابية · فحص مجاني للطلاء" : "Al-Kilabiyah · Free paint check"}
+                    {isAr ? "الرياض · فحص مجاني للطلاء" : "Riyadh · Free paint check"}
                   </span>
                 </div>
                 <span className="w-8 h-8 rounded-full bg-surface group-hover:bg-gold text-on-surface inline-flex items-center justify-center shrink-0 transition-colors duration-300">
@@ -136,8 +136,8 @@ export default function HomePage({ introDone = true }) {
                     src="/images/hero-pagani.webp"
                     alt={
                       isAr
-                        ? "سيارة باجاني محمية بأفلام PPF والنانو سيراميك في AD CARS"
-                        : "Pagani Huayra hypercar protected with AD CARS PPF and 9H ceramic coating"
+                        ? "سيارة باجاني محمية بأفلام PPF والنانو سيراميك في NINE ROAD"
+                        : "Pagani Huayra hypercar protected with NINE ROAD PPF and 9H ceramic coating"
                     }
                     width={1127}
                     height={442}
@@ -180,8 +180,8 @@ export default function HomePage({ introDone = true }) {
               src="/images/hero-pagani.webp"
               alt={
                 isAr
-                  ? "سيارة باجاني محمية بأفلام PPF والنانو سيراميك في AD CARS"
-                  : "Pagani Huayra hypercar protected with AD CARS PPF and 9H ceramic coating"
+                  ? "سيارة باجاني محمية بأفلام PPF والنانو سيراميك في NINE ROAD"
+                  : "Pagani Huayra hypercar protected with NINE ROAD PPF and 9H ceramic coating"
               }
               width={1127}
               height={442}
@@ -204,7 +204,7 @@ export default function HomePage({ introDone = true }) {
         </div>
       </section>
 
-      {/* 01 / WHY AD CARS */}
+      {/* 01 / WHY NINE ROAD */}
       <section ref={whyRef} className="bg-surface pt-16 pb-14 md:pt-32 lg:pt-40 md:pb-24 lg:pb-32 cv-auto">
         <div className="max-w-7xl mx-auto px-page-margin flex flex-col gap-10 md:gap-14 lg:gap-16">
           <div
@@ -214,7 +214,7 @@ export default function HomePage({ introDone = true }) {
           >
             <div className="lg:col-span-7 flex flex-col gap-4">
               <span className="font-label text-label-md uppercase text-on-surface-variant">
-                {isAr ? "01 / لماذا AD CARS" : "01 / WHY AD CARS"}
+                {isAr ? "01 / لماذا NINE ROAD" : "01 / WHY NINE ROAD"}
               </span>
               <h2 className="font-headline font-bold text-headline-lg-mobile md:text-display-lg text-on-surface text-balance tracking-[-0.03em]">
                 {isAr
@@ -225,8 +225,8 @@ export default function HomePage({ introDone = true }) {
             <div className="lg:col-span-5 flex flex-col gap-4 lg:pt-6">
               <p className="font-body text-body-md text-on-surface-variant text-pretty">
                 {isAr
-                  ? "نفحص كل قطعة بالمقياس الرقمي قبل البدء، ونلمع تحت إضاءة دقيقة، ثم نغلف سيارتك داخل غرف معزولة عن الغبار في الكلابية دون استعجال."
-                  : "Every panel is measured with an ultrasonic gauge, polished under bright inspection lights, and sealed inside our filtered Al-Kilabiyah bay. No shortcuts, and no rushing your car out the door."}
+                  ? "نفحص كل قطعة بالمقياس الرقمي قبل البدء، ونلمع تحت إضاءة دقيقة، ثم نغلف سيارتك داخل غرف معزولة عن الغبار في الرياض دون استعجال."
+                  : "Every panel is measured with an ultrasonic gauge, polished under bright inspection lights, and sealed inside our filtered Riyadh bay. No shortcuts, and no rushing your car out the door."}
               </p>
               <Link
                 to="/about"
@@ -235,7 +235,7 @@ export default function HomePage({ introDone = true }) {
               >
                 <KineticLabel
                   text={isAr ? "تعرّف على المركز" : "Meet the studio"}
-                  hoverText={isAr ? "قصتنا في الأحساء" : "Our Al-Ahsa story"}
+                  hoverText={isAr ? "قصتنا في الرياض" : "Our RIYADH story"}
                 />
                 <Icon
                   name="arrow_forward"

@@ -1,8 +1,8 @@
 {
-  "name": "ad-cars-website",
+  "name": "nine-road-website",
   "version": "1.0.0",
   "private": true,
-  "description": "AD CARS Auto Detailing, PPF, Ceramic Coating, Window Tint & PDR Studio — Al-Ahsa, Saudi Arabia",
+  "description": "NINE ROAD (ناين رود) Auto Detailing, PPF, Thermal Tint & Polishing Studio — Riyadh, Saudi Arabia",
   "type": "module",
   "scripts": {
     "dev": "vite",

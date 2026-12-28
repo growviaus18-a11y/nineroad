@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 import { motion } from "framer-motion";
 
 const PREMIUM_EASE = [0.22, 1, 0.36, 1];

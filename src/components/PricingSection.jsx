@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import Icon from "./Icon";
 import KineticLabel from "./KineticLabel";
@@ -230,7 +230,7 @@ export default function PricingSection() {
               <div className="flex items-center -space-x-2 rtl:space-x-reverse">
                 <img
                   src="/images/specialist-ppf.webp"
-                  alt="AD CARS Specialist"
+                  alt="NINE ROAD Specialist"
                   width={48}
                   height={48}
                   loading="lazy"
@@ -249,8 +249,8 @@ export default function PricingSection() {
                 </h3>
                 <p className="hidden sm:block font-body text-body-sm text-on-surface-variant">
                   {isAr
-                    ? "تفضل بزيارتنا في الكلابية للحصول على فحص مجاني لسماكة الطلاء وتوصية صادقة."
-                    : "Drop by Al-Kilabiyah for a free ultrasonic paint depth check and honest bay quote."}
+                    ? "تفضل بزيارتنا في الرياض للحصول على فحص مجاني لسماكة الطلاء وتوصية صادقة."
+                    : "Drop by Riyadh for a free ultrasonic paint depth check and honest bay quote."}
                 </p>
               </div>
 

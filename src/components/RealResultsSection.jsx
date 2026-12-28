@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+﻿import React, { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { ArrowRight, ExternalLink, Maximize2, X } from "lucide-react";
 import BeforeAfterSlider from "./BeforeAfterSlider";
@@ -28,8 +28,8 @@ const STUDIO_BUILDS = [
     tagAr: "غسيل تفصيلي + نانو سيراميك",
     titleEn: "Desert Dust Removal & 9H Gloss Seal",
     titleAr: "إزالة أتربة الصحراء وتلميع نانو سيراميك",
-    metaEn: "Black Luxury SUV · Al-Kilabiyah Bay",
-    metaAr: "دفع رباعي فاخر · مركز الكلابية",
+    metaEn: "Black Luxury SUV · Riyadh Bay",
+    metaAr: "دفع رباعي فاخر · مركز الرياض",
     notesEn:
       "Multi-stage foam pre-wash, iron & clay decontamination, and hydrophobic 9H ceramic finish restoring deep black mirror reflections.",
     notesAr:

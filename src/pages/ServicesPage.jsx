@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { ArrowRight, Camera, ChevronDown, FileCheck2, ShieldCheck, Wind } from "lucide-react";
 import SubpageHero from "../components/SubpageHero";
@@ -144,8 +144,8 @@ export default function ServicesPage() {
         titleAr="حماية، نانو"
         accentEn="& Window Tint."
         accentAr="وتظليل حراري."
-        subtitleEn="Everything your car needs against Al-Ahsa heat, sand, and stone chips — installed in-house with real warranties."
-        subtitleAr="كل ما تحتاجه سيارتك لمواجهة حرارة الأحساء والرمال والحصى — بأيدي فنيين معتمدين وضمان حقيقي."
+        subtitleEn="Everything your car needs against RIYADH heat, sand, and stone chips — installed in-house with real warranties."
+        subtitleAr="كل ما تحتاجه سيارتك لمواجهة حرارة الرياض والرمال والحصى — بأيدي فنيين معتمدين وضمان حقيقي."
         stats={[
           { labelEn: "FILM SPEC", labelAr: "الحماية", valueEn: "8.5-Mil Self-Healing PPF", valueAr: "حماية ذاتية الإصلاح 8.5 ميل" },
           { labelEn: "COATING", labelAr: "النانو", valueEn: "9H SiO2 Ceramic", valueAr: "نانو سيراميك 9H" },
@@ -212,7 +212,7 @@ export default function ServicesPage() {
         <div className="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-5 flex flex-col gap-4">
             <span className="font-label text-label-sm uppercase tracking-wider text-on-surface-variant">
-              {isAr ? "02 / معايير AD CARS" : "02 / WHY AD CARS"}
+              {isAr ? "02 / معايير NINE ROAD" : "02 / WHY NINE ROAD"}
             </span>
             <h2 className="font-display font-medium text-headline-lg-mobile md:text-headline-lg text-on-surface leading-[1.1] tracking-[-0.02em]">
               {isAr ? "المعايير التي يتجاهلها الآخرون." : "The standards other shops skip."}

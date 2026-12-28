@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 import { NavLink, Link } from "react-router-dom";
 import { useStudio } from "../context/StudioContext";
 import Icon from "./Icon";
@@ -31,10 +31,10 @@ export default function Header() {
 
   return (
     <header className="relative z-20 w-full max-w-7xl mx-auto px-page-margin pt-6 pb-4 flex items-center justify-between gap-4">
-      <Link to="/" className="inline-flex items-center gap-3 shrink-0 group" aria-label="AD CARS Home">
+      <Link to="/" className="inline-flex items-center gap-3 shrink-0 group" aria-label="NINE ROAD Home">
         <img
-          src="/images/ad-cars-logo.webp"
-          alt="AD CARS — الخيار الأفضل للعناية بالسيارات"
+          src="/images/nine-road-logo.jpg"
+          alt="NINE ROAD — خدمة العناية الشاملة للسيارات"
           width={160}
           height={110}
           className="h-11 md:h-12 w-auto object-contain drop-shadow-[0_6px_16px_rgba(216,166,72,0.22)] transition-transform duration-300 group-hover:scale-[1.03]"

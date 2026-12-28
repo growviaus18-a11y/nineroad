@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import SubpageHero from "../components/SubpageHero";
 import BeforeAfterSlider from "../components/BeforeAfterSlider";
 import { useStudio } from "../context/StudioContext";
@@ -199,7 +199,7 @@ export default function GalleryPage() {
           <div className="lg:col-span-7 rounded-3xl overflow-hidden border border-obsidian-outline">
             <img
               src="/images/subpages/gallery-gt3.webp"
-              alt="Porsche 911 GT3 Touring inside AD CARS studio bay"
+              alt="Porsche 911 GT3 Touring inside NINE ROAD studio bay"
               loading="lazy"
               decoding="async"
               className="w-full h-72 sm:h-96 object-cover"
@@ -216,7 +216,7 @@ export default function GalleryPage() {
             <p className="font-body text-body-md text-obsidian-muted leading-relaxed">
               {isAr
                 ? "تم تغليف كامل الواجهة الأمامية بأفلام حماية ذاتية الإصلاح بسماكة 8.5 ميل، مع تطبيق نانو سيراميك 7 سنوات لباقي البودي."
-                : "Track days and Al-Ahsa highway miles. We wrapped every forward-facing panel in 8.5-mil film and sealed the rest in 7-year ceramic."}
+                : "Track days and RIYADH highway miles. We wrapped every forward-facing panel in 8.5-mil film and sealed the rest in 7-year ceramic."}
             </p>
             <div className="grid grid-cols-2 gap-6 pt-4 border-t border-obsidian-outline">
               <div className="flex flex-col gap-1">

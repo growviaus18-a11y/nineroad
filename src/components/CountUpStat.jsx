@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from "react";
+﻿import React, { useEffect, useRef, useState } from "react";
 
 export function useInViewOnce(threshold = 0.2) {
   const ref = useRef(null);

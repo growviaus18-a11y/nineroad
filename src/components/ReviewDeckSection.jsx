@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+﻿import React, { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, ExternalLink, Star } from "lucide-react";
 import { useStudio } from "../context/StudioContext";
@@ -87,20 +87,20 @@ export default function ReviewDeckSection() {
             {isAr ? (
               <>
                 <span>آراء ملاك السيارات </span>
-                <span className="text-primary">في الأحساء</span>
+                <span className="text-primary">في الرياض</span>
               </>
             ) : (
               <>
                 <span>Trusted by drivers </span>
-                <span className="text-primary">across Al-Ahsa</span>
+                <span className="text-primary">across RIYADH</span>
               </>
             )}
           </h2>
 
           <p className="font-body text-body-md text-on-surface-variant leading-relaxed">
             {isAr
-              ? "مراجعات حقيقية نشرها عملاؤنا مباشرة على خرائط جوجل بعد استلام سياراتهم من مركزنا في الكلابية."
-              : "Every review here was posted directly by local owners on Google Maps after picking up their car from our Al-Kilabiyah bay."}
+              ? "مراجعات حقيقية نشرها عملاؤنا مباشرة على خرائط جوجل بعد استلام سياراتهم من مركزنا في الرياض."
+              : "Every review here was posted directly by local owners on Google Maps after picking up their car from our Riyadh bay."}
           </p>
 
           <a

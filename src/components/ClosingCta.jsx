@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 import { Link } from "react-router-dom";
 import { useStudio } from "../context/StudioContext";
 import { STUDIO_BUSINESS } from "../data/studioData";
@@ -14,7 +14,7 @@ export default function ClosingCta() {
       <div className="max-w-7xl mx-auto px-page-margin flex flex-wrap items-center justify-between gap-6">
         <div className="flex flex-col gap-2 max-w-xl">
           <span className="font-label text-label-sm text-ember">
-            {isAr ? "فحص مجاني للطلاء" : "Free Paint Check · Al-Kilabiyah"}
+            {isAr ? "فحص مجاني للطلاء" : "Free Paint Check · Riyadh"}
           </span>
           <h2 className="font-display font-semibold text-headline-lg-mobile md:text-headline-lg text-on-obsidian tracking-[-0.025em]">
             {isAr

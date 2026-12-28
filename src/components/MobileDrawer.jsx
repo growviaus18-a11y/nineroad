@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+﻿import React, { useEffect } from "react";
 import { NavLink } from "react-router-dom";
 import { useStudio } from "../context/StudioContext";
 import { STUDIO_BUSINESS } from "../data/studioData";
@@ -29,8 +29,8 @@ export default function MobileDrawer() {
         <div className="flex flex-col gap-6">
           <div className="flex items-center justify-between">
             <img
-              src="/images/ad-cars-logo.webp"
-              alt="AD CARS"
+              src="/images/nine-road-logo.jpg"
+              alt="NINE ROAD"
               width={140}
               height={96}
               className="h-10 w-auto object-contain"

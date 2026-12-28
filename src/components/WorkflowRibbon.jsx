@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import {
@@ -68,7 +68,7 @@ const BAY_STAGES = [
     durationEn: "1–2 days",
     durationAr: "1–2 يوم",
     descEn:
-      "Wrapped-edge 8.5 mil PPF, 9H ceramic coating, or Saudi-compliant thermal tint applied inside our dust-filtered Al-Kilabiyah bay.",
+      "Wrapped-edge 8.5 mil PPF, 9H ceramic coating, or Saudi-compliant thermal tint applied inside our dust-filtered Riyadh bay.",
     descAr:
       "تطبيق أفلام حماية 8.5 ميل أو نانو سيراميك 9H أو تظليل حراري داخل غرف معزولة عن الغبار.",
     specEn: "Dust-Filtered Bay · Wrapped Edges",
@@ -114,8 +114,8 @@ export default function WorkflowRibbon() {
           <div className="lg:col-span-5 flex flex-col items-start lg:items-end gap-4">
             <p className="font-body text-body-md text-obsidian-muted lg:text-end leading-relaxed">
               {isAr
-                ? "اضغط على أي مرحلة لاستعراض تفاصيل العمل في مركز الكلابية. نرسل لك صوراً واضحة عبر واتساب بعد كل مرحلة."
-                : "Select any stage below to inspect what happens inside our Al-Kilabiyah bay — with WhatsApp photo updates sent at every step."}
+                ? "اضغط على أي مرحلة لاستعراض تفاصيل العمل في مركز الرياض. نرسل لك صوراً واضحة عبر واتساب بعد كل مرحلة."
+                : "Select any stage below to inspect what happens inside our Riyadh bay — with WhatsApp photo updates sent at every step."}
             </p>
             <Link
               to="/contact"
