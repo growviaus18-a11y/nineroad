@@ -115,7 +115,7 @@ export default function ReviewDeckSection() {
               ))}
             </span>
             <span>
-              {isAr ? "4.8★ من 30 مراجعة على جوجل" : "4.8★ across 30 Google Maps reviews"}
+              {isAr ? "4.8★ من 51 مراجعة على جوجل" : "4.8★ across 51 Google Maps reviews"}
             </span>
             <ExternalLink size={14} className="text-on-surface-variant group-hover:text-primary transition-colors" />
           </a>
