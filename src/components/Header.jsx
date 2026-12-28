@@ -31,13 +31,13 @@ export default function Header() {
 
   return (
     <header className="relative z-20 w-full max-w-7xl mx-auto px-page-margin pt-6 pb-4 flex items-center justify-between gap-4">
-      <Link to="/" className="inline-flex items-center gap-3 shrink-0 group" aria-label="NINE ROAD Home">
+      <Link to="/" className="inline-flex items-center gap-3 shrink-0 group bg-white/95 rounded-xl px-2.5 py-1 shadow-md" aria-label="NINE ROAD Home">
         <img
           src="/images/nine-road-logo.png"
           alt="NINE ROAD — خدمة العناية الشاملة للسيارات"
           width={160}
           height={110}
-          className="h-11 md:h-12 w-auto object-contain drop-shadow-[0_6px_16px_rgba(216,166,72,0.22)] transition-transform duration-300 group-hover:scale-[1.03]"
+          className="h-10 md:h-11 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
         />
       </Link>
 
