@@ -38,7 +38,7 @@ export default function Footer() {
         <div className="lg:col-span-5 flex flex-col gap-5">
           <Link to="/" className="inline-flex items-center self-start">
             <img
-              src="/images/nine-road-logo.png"
+              src="/images/nine-road-logo.jpg"
               alt="NINE ROAD — خدمة العناية الشاملة للسيارات"
               width={180}
               height={120}
