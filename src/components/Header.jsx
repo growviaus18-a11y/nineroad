@@ -33,7 +33,7 @@ export default function Header() {
     <header className="relative z-20 w-full max-w-7xl mx-auto px-page-margin pt-6 pb-4 flex items-center justify-between gap-4">
       <Link to="/" className="inline-flex items-center gap-3 shrink-0 group" aria-label="NINE ROAD Home">
         <img
-          src="/images/nine-road-logo.jpg"
+          src="/images/nine-road-logo.png"
           alt="NINE ROAD — خدمة العناية الشاملة للسيارات"
           width={160}
           height={110}

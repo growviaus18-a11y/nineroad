@@ -81,7 +81,7 @@ export default function IntroReveal({ onComplete }) {
               {/* Glossy light sweep across the logo */}
               <div className="relative overflow-hidden rounded-2xl p-3">
                 <img
-                  src="/images/nine-road-logo.jpg"
+                  src="/images/nine-road-logo.png"
                   alt="NINE ROAD"
                   className="h-16 sm:h-20 w-auto object-contain drop-shadow-[0_10px_28px_rgba(255,90,31,0.35)]"
                   decoding="sync"
